@@ -123,4 +123,3 @@ assets/                 generated icon
 
 Provided as-is, without warranty of any kind. You are responsible for how you
 use it.
-
